@@ -1,4 +1,25 @@
-# Context Engine Simulator
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">Context Engine Simulator</h3>
+  </a>
+</p>
+
+<p align="center">
+  A/B test whether pre-gathered context helps coding agents (Claude, Codex, Cursor, Grok) complete tasks faster, cheaper, and better
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 A/B test whether pre-gathered organizational context helps AI coding agents complete tasks **faster, cheaper, and better**.
 
@@ -6,7 +27,7 @@ The simulator runs the *same task twice* against a real repository — once as a
 
 It works with multiple coding-agent CLIs — **Claude Code**, **OpenAI Codex**, **Cursor**, and **Grok** — so you can compare how each one benefits from context.
 
-> Powered by [Unblocked](https://getunblocked.com).
+> Powered by [Unblocked](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_engine_simulator).
 
 ---
 
